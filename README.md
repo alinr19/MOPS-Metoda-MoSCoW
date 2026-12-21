@@ -48,7 +48,7 @@ Studiul de caz utilizeaza date simulate pentru evaluarea:
 
 ## Prezentare
 
-📊 [Descarca prezentarea PowerPoint](./MOPS-Metoda-MoSCoW.pptx)
+📊 [Descarca prezentarea PowerPoint](https://github.com/alinr19/MOPS-Metoda-MoSCoW/raw/refs/heads/main/MOPS-Metoda-MoSCoW.pptx)
 
 ## Concepte abordate
 
@@ -66,9 +66,7 @@ Studiul de caz utilizeaza date simulate pentru evaluarea:
 **Stoian Robert Alin**
 
 - Grupa: 406
-- Disciplina: MOPS
-- Tema: 8
+- Disciplina: Management-ul si organizarea proiectelor software
+- Tema: 8 
 
 ---
-
-Proiect realizat in scop educational.
