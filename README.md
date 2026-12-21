@@ -48,7 +48,7 @@ Studiul de caz utilizeaza date simulate pentru evaluarea:
 
 ## Prezentare
 
-📊 [Descarca prezentarea PowerPoint](https://github.com/alinr19/MOPS-Metoda-MoSCoW/raw/refs/heads/main/MOPS-Metoda-MoSCoW.pptx)
+📊 [Descarca prezentarea PowerPoint](https://github.com/alinr19/MOPS-Metoda-MoSCoW/raw/refs/heads/main/Metoda-MoSCoW.pptx)
 
 ## Concepte abordate
 
